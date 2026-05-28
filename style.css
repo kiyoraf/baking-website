@@ -1,0 +1,527 @@
+/* --- Global Styles & Reset --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #4A4A4A;
+    background-color: #FFFDFB;
+    line-height: 1.6;
+}
+
+/* --- Header / Navigation --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #FFE4E1;
+}
+
+.logo {
+    font-family: 'Sacramento', cursive;
+    font-size: 2.2rem;
+    color: #D4A373;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #6B5B52;
+    margin-left: 25px;
+    font-size: 0.95rem;
+    font-weight: 400;
+    transition: color 0.3s ease;
+}
+
+nav a:hover, nav a.active {
+    color: #FFB6C1;
+}
+
+/* --- Homepage Hero Section --- */
+.hero {
+    background-image: linear-gradient(rgba(255, 254, 252, 0.4), rgba(255, 254, 252, 0.4)), url('images/homepage-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 80vh; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero-content {
+    max-width: 700px;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(255, 182, 193, 0.15);
+}
+
+.heart-icon {
+    font-size: 2rem;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.2rem;
+    color: #4A3E3D;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: #6B5B52;
+    margin-bottom: 30px;
+}
+
+/* --- Buttons --- */
+.btn-main {
+    display: inline-block;
+    padding: 12px 35px;
+    background-color: #FFB6C1;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 182, 193, 0.4);
+}
+
+.btn-main:hover {
+    background-color: #FFA07A;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    display: inline-block;
+    padding: 8px 20px;
+    background-color: transparent;
+    color: #6B5B52;
+    border: 1px solid #FFE4E1;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #FFB6C1;
+    color: #FFFFFF;
+    border-color: #FFB6C1;
+}
+
+/* --- Menu & Recipe Row Section --- */
+.menu-header {
+    text-align: center;
+    padding: 60px 20px 40px;
+}
+
+.menu-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    color: #4A3E3D;
+    margin-bottom: 10px;
+}
+
+.menu-header p {
+    color: #8C827B;
+    font-size: 1.1rem;
+}
+
+.menu-container-row {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 20px 80px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.recipe-card-fixed {
+    background: #FFFFFF;
+    border: 1px solid #FFF5F5;
+    padding: 15px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(255, 210, 215, 0.25);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.recipe-card-fixed:hover {
+    transform: translateY(-6px);
+}
+
+.recipe-image-wrapper {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    background-color: #FFF9F9;
+}
+
+.recipe-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.recipe-card-fixed:hover .recipe-img {
+    transform: scale(1.04);
+}
+
+.recipe-badge {
+    display: inline-block;
+    align-self: flex-start;
+    background-color: #FFF2F2;
+    color: #E29595;
+    font-size: 0.75rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 4px 12px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.recipe-card-fixed h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    color: #4A3E3D;
+    margin-bottom: 8px;
+    line-height: 1.3;
+}
+
+.recipe-card-fixed p {
+    font-size: 0.88rem;
+    color: #6B5B52;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.recipe-card-fixed .btn-secondary {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+/* --- Inspired Asymmetric Story Page Layout --- */
+.story-layout-container {
+    max-width: 1200px;
+    margin: 60px auto 100px;
+    padding: 0 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    position: relative;
+}
+
+.story-left-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 20px;
+}
+
+.deco-sparkle {
+    color: #FFC0CB;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    align-self: flex-start;
+}
+
+.deco-sparkle-bottom {
+    position: absolute;
+    bottom: -30px;
+    right: 20px;
+    color: #FFC0CB;
+    font-size: 1.5rem;
+}
+
+.story-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.8rem;
+    line-height: 1.1;
+    font-weight: 400;
+    color: #222222;
+    margin-bottom: 30px;
+    letter-spacing: -1px;
+}
+
+.story-subtitle {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #333333;
+    margin-bottom: 25px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+.story-paragraph p {
+    font-size: 0.98rem;
+    color: #555555;
+    line-height: 1.75;
+    margin-bottom: 20px;
+}
+
+.story-action-row {
+    margin-top: 15px;
+}
+
+.btn-story-pill {
+    display: inline-block;
+    padding: 12px 35px;
+    background-color: #FFE4E1; 
+    color: #5D4A4A;
+    text-decoration: none;
+    border-radius: 40px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-story-pill:hover {
+    background-color: #FFC0CB;
+    transform: translateY(-1px);
+}
+
+.story-right-panel {
+    position: relative;
+    width: 100%;
+}
+
+.story-image-frame {
+    width: 100%;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+}
+
+.story-profile-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* --- Recipe Detail Pages Layout --- */
+.recipe-detail-container {
+    max-width: 1100px;
+    margin: 40px auto 80px;
+    padding: 0 30px;
+}
+
+.recipe-hero-layout {
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    gap: 50px;
+    align-items: start;
+    margin-bottom: 40px;
+}
+
+.recipe-hero-image-frame {
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.recipe-hero-image-frame img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.recipe-meta-panel {
+    padding-top: 10px;
+}
+
+.recipe-meta-panel h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.4rem;
+    line-height: 1.1;
+    color: #2F2F2F;
+    margin-bottom: 20px;
+}
+
+.recipe-description {
+    font-size: 1.05rem;
+    color: #6B5B52;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.recipe-stats {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.stat-item h4 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #4A4A4A;
+    margin-bottom: 4px;
+}
+
+.stat-item p {
+    font-size: 0.95rem;
+    color: #8C827B;
+}
+
+.recipe-buttons-row {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-recipe-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 24px;
+    border: 1px solid #4A3E3D;
+    background-color: transparent;
+    color: #4A3E3D;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-recipe-action:hover {
+    background-color: #FFF5F5;
+    border-color: #FFB6C1;
+    color: #E29595;
+}
+
+.wavy-divider {
+    height: 30px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,42.4V0Z' fill='%23FFE4E1' opacity='.4'%3E%3C/path%3E%3C/svg%3E");
+    background-size: 100% 100%;
+    margin: 40px 0;
+}
+
+.ingredients-section-wrapper {
+    max-width: 700px;
+    margin-top: 20px;
+}
+
+.ingredients-section-wrapper h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.6rem;
+    color: #2F2F2F;
+    margin-bottom: 30px;
+}
+
+.ingredient-group-title {
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #2F2F2F;
+    margin: 30px 0 15px 0;
+}
+
+.ingredients-list {
+    list-style: none;
+}
+
+.ingredients-list li {
+    position: relative;
+    padding-left: 24px;
+    margin-bottom: 12px;
+    font-size: 1.05rem;
+    color: #4A4A4A;
+}
+
+.ingredients-list li::before {
+    content: "•";
+    position: absolute;
+    left: 4px;
+    color: #333333;
+    font-size: 1.2rem;
+    top: -2px;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #FFFFFF;
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid #FFE4E1;
+    font-size: 0.9rem;
+    color: #8C827B;
+}
+
+.cursive-footer {
+    font-family: 'Sacramento', cursive;
+    font-size: 1.8rem;
+    color: #FFB6C1;
+    margin-bottom: 10px;
+}
+
+/* --- Responsive Media Queries --- */
+@media (max-width: 1024px) {
+    .menu-container-row {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+}
+
+@media (max-width: 992px) {
+    .story-layout-container {
+        grid-template-columns: 1fr;
+        gap: 50px;
+        margin-top: 30px;
+        padding: 0 20px;
+    }
+    .story-title {
+        font-size: 3rem;
+    }
+    .story-left-panel {
+        padding-right: 0;
+    }
+}
+
+@media (max-width: 850px) {
+    .recipe-hero-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .recipe-meta-panel h1 {
+        font-size: 2.6rem;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav a {
+        margin: 0 10px;
+    }
+    .hero h1 {
+        font-size: 2.4rem;
+    }
+    .menu-container-row {
+        grid-template-columns: 1fr;
+    }
+}
